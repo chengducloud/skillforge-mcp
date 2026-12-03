@@ -27,4 +27,4 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); version
 - `skills_read_resource` 拒绝任何逃逸技能目录的路径（`../`、绝对路径）。
 - 服务不执行技能内的任何脚本，只做读取与返回。
 
-[0.1.0]: https://github.com/your-name/skillforge-mcp/releases/tag/v0.1.0
+[0.1.0]: https://github.com/chengducloud/skillforge-mcp/releases/tag/v0.1.0

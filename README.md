@@ -6,7 +6,7 @@
 
 本地优先 · 渐进式披露 · 零配置启动 · 7 个 MCP 工具 · 双传输（stdio / Streamable HTTP）
 
-[![CI](https://github.com/your-name/skillforge-mcp/actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
+[![CI](https://github.com/chengducloud/skillforge-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/chengducloud/skillforge-mcp/actions/workflows/ci.yml)
 [![Node](https://img.shields.io/badge/node-%3E%3D20-3c873a)](https://nodejs.org)
 [![MCP](https://img.shields.io/badge/MCP-2025--06--18-6b4fbb)](https://modelcontextprotocol.io)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
@@ -147,7 +147,7 @@ SkillForge MCP 就是这两件事的答案：它把本地技能目录**扫描成
 ## 快速开始
 
 ```bash
-git clone https://github.com/your-name/skillforge-mcp.git
+git clone https://github.com/chengducloud/skillforge-mcp.git
 cd skillforge-mcp
 npm install
 npm run build
