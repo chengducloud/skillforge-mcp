@@ -1,0 +1,56 @@
+{
+  "name": "skillforge-mcp",
+  "version": "0.1.0",
+  "description": "A local-first Agent Skills registry that speaks MCP — scan SKILL.md bundles, search them, expose progressive disclosure as MCP tools, resources and prompts.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "agent-skills",
+    "skills",
+    "llm",
+    "tool-use",
+    "claude",
+    "cursor",
+    "typescript"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "skillforge": "./dist/cli.js",
+    "skillforge-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "skills",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\"",
+    "dev": "tsx watch src/cli.ts serve",
+    "start": "node dist/cli.js serve",
+    "serve:http": "node dist/cli.js serve --http --port 7331",
+    "example": "node dist/examples/client.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --import tsx --test test/registry.test.ts test/validator.test.ts test/tools.test.ts",
+    "prepublishOnly": "npm run clean && npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.20.2",
+    "chokidar": "^3.6.0",
+    "commander": "^12.1.0",
+    "express": "^4.21.1",
+    "gray-matter": "^4.0.3"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.9.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}

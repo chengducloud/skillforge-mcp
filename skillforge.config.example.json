@@ -1,0 +1,13 @@
+{
+  "roots": ["skills", "~/.agent-skills"],
+  "maxBodyChars": 24000,
+  "maxDepth": 3,
+  "ignore": ["node_modules", ".git", "dist", "__pycache__", ".venv"],
+  "http": {
+    "port": 7331,
+    "host": "127.0.0.1",
+    "path": "/mcp"
+  },
+  "watch": false,
+  "logLevel": "info"
+}
